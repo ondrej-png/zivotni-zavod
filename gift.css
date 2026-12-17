@@ -1,0 +1,200 @@
+html {
+    background-color: #173D2B;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    scroll-behavior: smooth;
+}
+
+nav {
+    font-size: 35px;
+    padding: 8px;
+    margin: 7px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #173D2B;
+    transition: 0.8s;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(231, 231, 231);
+    transition: 1.1s;
+    border: 2px solid;
+    padding: 12px;
+    border-radius: 40px;
+    
+}
+
+nav a:hover {
+    scale: 1.1;
+    color: whitesmoke;
+}
+
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 60px;
+}
+
+p {
+    color: white;
+    font-size: 28px;
+}
+
+img {
+    font-size: 26px;
+    width: 400px;
+}
+
+[id] {
+    
+    padding: 10px;
+    margin: 25px;
+}
+
+.popis {
+    text-align: center;
+}
+
+.highlight {
+    color: #D5A84C;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+
+
+/*----------*/
+/*----------*/
+/*----------*/
+
+#uvod {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.uvod-text {
+    flex: 1;
+}
+    
+#uvod img {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/*----------*/
+/*----------*/
+/*----------*/
+
+.zavod {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+.zavod p {
+    flex: 1;
+}
+
+.zavod img {
+    width: 400px;
+    height: auto;
+    border-radius: 15px;
+}
+
+@media (max-width: 700px) {
+    .zavod {
+        flex-direction: column;
+    }
+
+    .zavod img {
+        width: 100%;
+    }
+}
+
+/*----------*/
+/*----------*/
+/*----------*/
+
+
+
+/*----------*/
+/*----------*/
+/*----------*/
+
+table {
+    color: #ffffff;
+    margin: 90px 0px 200px 2%;
+  border-collapse: collapse;
+  width: 95%;
+}
+
+td, th {
+  padding: 50px;
+  text-align: left;
+  border-bottom: 1px solid #DDD;
+}
+
+tr:hover {
+    background-color: #D5A84C;
+    color: #000000;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+/*Img*/
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*Nav*/
+nav {
+    flex-wrap: wrap;
+}
+
+/*Phones*/
+@media (max-width: 700px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    nav {
+        gap: 8px;
+        font-size: 18px;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    #uvod, .zavod {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #uvod img, .zavod img {
+        width: 100%;
+    }
+
+    td, th {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    table {
+        width: 100%;
+        margin: 30px 0;
+    }
+}
